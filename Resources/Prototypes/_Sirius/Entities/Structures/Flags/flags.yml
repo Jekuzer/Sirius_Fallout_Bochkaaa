@@ -1,0 +1,43 @@
+- type: entity
+  parent: N14SignBase
+  id: SiriusFlagCanaan
+  name: Флаг Нью-Ханаана
+  description: Длинный горизонтальный флаг Нью-Ханаана на стене.
+  suffix: Canaan
+  components:
+  - type: Sprite
+    sprite: _Sirius/Objects/Misc/canaanflag.rsi
+    state: flag_canaan
+
+- type: entity
+  parent: N14SignBase
+  id: SiriusFlagCanaan2
+  name: Флаг Нью-Ханаана
+  description: Вертикальный флаг Нью-Ханаана на стене.
+  suffix: Canaan
+  components:
+  - type: Sprite
+    sprite: _Sirius/Objects/Misc/canaanflag2.rsi
+    state: flag_canaan2
+
+- type: entity
+  parent: N14SignBase
+  id: SiriusFlagWhitelegs
+  name: Флаг Белоногих
+  description: Длинный горизонтальный флаг Племени Белоногих на стене.
+  suffix: whitelegs
+  components:
+  - type: Sprite
+    sprite: _Sirius/Objects/Misc/whitelegsflag.rsi
+    state: flag_belonozhki
+
+- type: entity
+  parent: N14SignBase
+  id: SiriusFlagWhitelegs2
+  name: Флаг Белоногих
+  description: Вертикальный флаг Племени Белоногих на стене.
+  suffix: whitelegs
+  components:
+  - type: Sprite
+    sprite: _Sirius/Objects/Misc/whitelegsflag2.rsi
+    state: flag_belonozhki2
